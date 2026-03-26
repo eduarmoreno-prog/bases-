@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bases de Jabón Premium | Glicerina Colombia</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #8da290; 
+            --accent: #d4a373;  
+            --dark: #2d3436;
+            --light: #f9f9f9;
+            --whatsapp: #25D366;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light);
+            color: var(--dark);
+        }
+
+        header {
+            background: white;
+            padding: 3rem 1rem;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary);
+            font-size: 2.8rem;
+            margin: 0;
+        }
+
+        .subtitle {
+            color: var(--accent);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .badge {
+            background: #f0f4f1;
+            color: var(--primary);
+            padding: 5px 12px;
+            border-radius: 50px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .card-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin: 10px 0;
+        }
+
+        .price {
+            font-size: 1.3rem;
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .specs {
+            list-style: none;
+            padding: 0;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .specs li i {
+            color: var(--primary);
+            margin-right: 8px;
+        }
+
+        .btn-buy {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            padding: 0.8rem;
+            border-radius: 10px;
+            font-weight: 600;
+            gap: 8px;
+            transition: 0.3s;
+        }
+
+        .btn-buy:hover { background: #768a79; }
+
+        .wa-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--whatsapp);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            z-index: 100;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem;
+            background: white;
+            margin-top: 4rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="subtitle">Insumos de Alta Calidad</div>
+        <h1>Bases de Glicerina</h1>
+        <p>Precio especial: $22.000 COP</p>
+    </header>
+
+    <div class="container">
+        <div class="product-grid">
+            
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1605264964528-06403738d6dc?q=80&w=600" alt="Base Cristal">
+                <div class="card-body">
+                    <span class="badge">Pureza</span>
+                    <h2 class="card-title">Base Cristal</h2>
+                    <div class="price">$22.000</div>
+                    <ul class="specs">
+                        <li><i class="fas fa-check"></i> 100% Transparente</li>
+                        <li><i class="fas fa-check"></i> Ideal para encapsulados</li>
+                        <li><i class="fas fa-check"></i> Sin burbujas</li>
+                    </ul>
+                    <a href="https://wa.me/573000000000?text=Hola! Quiero la base Cristal" class="btn-buy">WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1547794666-3113a137433e?q=80&w=600" alt="Carbón Activado">
+                <div class="card-body">
+                    <span class="badge">Detox</span>
+                    <h2 class="card-title">Carbón Activado</h2>
+                    <div class="price">$22.000</div>
+                    <ul class="specs">
+                        <li><i class="fas fa-check"></i> Limpieza profunda</li>
+                        <li><i class="fas fa-check"></i> Control de grasa</li>
+                        <li><i class="fas fa-check"></i> Purificante natural</li>
+                    </ul>
+                    <a href="https://wa.me/573000000000?text=Hola! Quiero la base de Carbón" class="btn-buy">WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1590218121117-482a5070bd65?q=80&w=600" alt="Coco">
+                <div class="card-body">
+                    <span class="badge">Hidratante</span>
+                    <h2 class="card-title">Base de Coco</h2>
+                    <div class="price">$22.000</div>
+                    <ul class="specs">
+                        <li><i class="fas fa-check"></i> Alta cremosidad</li>
+                        <li><i class="fas fa-check"></i> Rica en Vitamina E</li>
+                        <li><i class="fas fa-check"></i> Espuma suave</li>
+                    </ul>
+                    <a href="https://wa.me/573000000000?text=Hola! Quiero la base de Coco" class="btn-buy">WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?q=80&w=600" alt="Oliva">
+                <div class="card-body">
+                    <span class="badge">Nutrición</span>
+                    <h2 class="card-title">Base de Oliva</h2>
+                    <div class="price">$22.000</div>
+                    <ul class="specs">
+                        <li><i class="fas fa-check"></i> Para piel sensible</li>
+                        <li><i class="fas fa-check"></i> Antioxidante natural</li>
+                        <li><i class="fas fa-check"></i> pH balanceado</li>
+                    </ul>
+                    <a href="https://wa.me/573000000000?text=Hola! Quiero la base de Oliva" class="btn-buy">WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1584305658820-ef4706932ee5?q=80&w=600" alt="Miel y Avena">
+                <div class="card-body">
+                    <span class="badge">Exfoliante</span>
+                    <h2 class="card-title">Miel y Avena</h2>
+                    <div class="price">$22.000</div>
+                    <ul class="specs">
+                        <li><i class="fas fa-check"></i> Exfoliación suave</li>
+                        <li><i class="fas fa-check"></i> Calma irritaciones</li>
+                        <li><i class="fas fa-check"></i> Brillo saludable</li>
+                    </ul>
+                    <a href="https://wa.me/573000000000?text=Hola! Quiero la base de Miel y Avena" class="btn-buy">WhatsApp</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <a href="https://wa.me/573000000000" class="wa-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 - Jabonería Artesanal Colombia<br>Envíos a todo el país</p>
+    </footer>
+
+</body>
+</html>
